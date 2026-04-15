@@ -1,0 +1,211 @@
+$color-green: #6eda78;
+$color-text: #333;
+$color-gray: #9e9e9e;
+$shape-size: 80px;
+$shape-transition: transform 0.15s ease;
+
+// ===== Mixins =====
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin btn-base {
+  cursor: pointer;
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  transition: opacity 0.2s ease, transform 0.1s ease;
+
+  &:hover {
+    opacity: 0.88;
+    transform: translateY(-1px);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+}
+
+// ===== Page Layout =====
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: $color-text;
+  width: 100%;
+  text-align: start;
+}
+
+.actionBar {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.iconBtn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  // gap: 8px;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  padding: 0;
+  transition: transform 0.15s ease;
+  position: relative;
+
+  &:hover { transform: scale(1.05); }
+  &:active { transform: scale(0.97); }
+}
+
+.iconCard {
+  @include flex-center;
+  gap: 50px;
+  width: 200px;
+  height: 120px;
+  background: #ffffff;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+
+  &.movePosition{
+    width: 240px;
+  }
+}
+
+.iconLabel {
+  position: absolute;
+  display: inline-block;
+  padding: 3px 14px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #fff;
+  bottom: -12px;
+
+  &.labelGreen  { background: $color-green;  }
+}
+
+// Arrow shapes
+.arrowLeft {
+  width: 60px;
+  height: 60px;
+  clip-path: polygon(100% 0%, 0% 50%, 100% 100%);
+  background-color: $color-gray;
+}
+
+.arrowRight {
+  width: 60px;
+  height: 60px;
+  clip-path: polygon(0% 0%, 100% 50%, 0% 100%);
+  background-color: $color-gray;
+}
+
+.arrowUp {
+  width: 60px;
+  height: 60px;
+  clip-path: polygon(50% 0%, 100% 100%, 0% 100%);
+  background-color: $color-gray;
+}
+
+.arrowDown {
+  width: 60px;
+  height: 60px;
+  clip-path: polygon(0% 0%, 100% 0%, 50% 100%);
+  background-color: $color-gray;
+}
+
+// ===== Grid =====
+.gridWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+}
+
+.row {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+// ===== Shape Wrapper =====
+.shapeBtn {
+  @include flex-center;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  padding: 0;
+  border-radius: 4px;
+  transition: $shape-transition;
+
+  &:hover {
+    transform: scale(1.05);
+  }
+
+  &:active {
+    transform: scale(0.96);
+  }
+}
+
+// White rectangle card that wraps each shape
+.shapeCard {
+  @include flex-center;
+  width: 200px;
+  height: 120px;
+  background: #ffffff;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+// ===== CSS Shapes (all gray) =====
+
+.circle {
+  width: $shape-size;
+  height: $shape-size;
+  border-radius: 50%;
+  background-color: $color-gray;
+}
+
+.square {
+  width: $shape-size;
+  height: $shape-size;
+  background-color: $color-gray;
+}
+
+.rectangle {
+  width: 110px;
+  height: 60px;
+  background-color: $color-gray;
+}
+
+.oval {
+  width: 100px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: $color-gray;
+}
+
+.rhombus {
+  width: 100px;
+  height: 60px;
+  clip-path: polygon(0% 0%, 80% 0%, 100% 100%, 20% 100%);
+  background-color: $color-gray;
+}
+
+.trapezoid {
+  width: 100px;
+  height: 60px;
+  background-color: $color-gray;
+  clip-path: polygon(15% 0%, 85% 0%, 100% 100%, 0% 100%);
+}

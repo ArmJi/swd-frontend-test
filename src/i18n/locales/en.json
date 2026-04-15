@@ -1,0 +1,70 @@
+{
+  "language": "Language",
+  "home": {
+    "test1Title": "Test 1",
+    "test1Desc": "Layout & Style",
+    "test2Title": "Test 2",
+    "test2Desc": "Form & Table"
+  },
+  "test1": {
+    "title": "Layout & Style",
+    "moveShape": "Move Shape",
+    "movePosition": "Move Position"
+  },
+  "test2": {
+    "title": "Form & Table",
+    "deleteSelected": "Delete",
+    "selectAll": "Select All",
+    "prefix": "Title",
+    "mr": "Mr.",
+    "mrs": "Mrs.",
+    "ms": "Miss",
+    "firstName": "Firstname",
+    "lastName": "Lastname",
+    "birthDate": "Birthday",
+    "nationality": "Nationality",
+    "citizenId": "CitizenID",
+    "gender": "Gender",
+    "male": "Male",
+    "female": "Female",
+    "other": "Unisex",
+    "phone": "Mobile Phone",
+    "passportNo": "Passport No",
+    "expectedSalary": "Expected Salary",
+    "submit": "Submit",
+    "edit": "EDIT",
+    "delete": "DELETE",
+    "cancel": "Cancel",
+    "resetForm": "Reset",
+    "prev": "PREV",
+    "next": "NEXT",
+    "selectNationality": "Please Select",
+    "thai": "Thai",
+    "american": "American",
+    "japanese": "Japanese",
+    "chinese": "Chinese",
+    "british": "British",
+    "french": "French",
+    "validation": {
+      "requiredPrefix": "Please select a title",
+      "requiredFirstName": "Please enter first name",
+      "requiredLastName": "Please enter last name",
+      "requiredBirthDate": "Please select birth date",
+      "requiredNationality": "Please select nationality",
+      "requiredCitizenId": "Please fill in citizen ID completely",
+      "requiredGender": "Please select gender",
+      "requiredPhone": "Please enter phone number",
+      "invalidPhone": "Invalid phone number (9-10 digits)",
+      "requiredSalary": "Please enter expected salary",
+      "invalidSalary": "Please enter a valid number"
+    },
+    "table": {
+      "no": "No.",
+      "name": "Name",
+      "gender": "Gender",
+      "phone": "Mobile Phone",
+      "nationality": "Nationality",
+      "actions": "Manage"
+    }
+  }
+}

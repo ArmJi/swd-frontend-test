@@ -1,0 +1,21 @@
+// ===== Variables =====
+$z-lang: 10;
+
+.wrapper {
+  min-height: 100vh;
+  position: relative;
+}
+
+.langSwitcher {
+  position: fixed;
+  top: 12px;
+  right: 16px;
+  z-index: $z-lang;
+  background: rgba(255, 255, 255, 1);
+  border-radius: 5px;
+  padding: 5px 5px;
+}
+
+.content {
+  padding: 30px 40px;
+}

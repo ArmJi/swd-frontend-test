@@ -1,0 +1,114 @@
+// ===== Variables =====
+$card-bg: #ffffff;
+$border-radius: 8px;
+$border-color: #000;
+$shadow-card: 0 1px 4px rgba(0, 0, 0, 0.08);
+$label-color: rgba(0, 0, 0, 0.88);
+
+.page {
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+// ── Form Card ────────────────────────────────────────────────────────────────
+.formCard {
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+  padding: 20px 24px 4px;
+  box-shadow: $shadow-card;
+  max-width: 1000px;
+  margin-inline: auto;
+}
+
+.form {
+  width: 100%;
+
+  // Force horizontal layout for all form items (label left, input right)
+  :global {
+    .ant-form-item {
+      margin-bottom: 12px;
+    }
+
+    .ant-form-item-label > label {
+      color: $label-color;
+      white-space: nowrap;
+    }
+
+    // Validation error text
+    .ant-form-item-explain-error {
+      font-size: 12px;
+      min-height: 0;
+      line-height: 1.4;
+    }
+  }
+}
+
+// ── Multi-column form rows ────────────────────────────────────────────────────
+.row3col {
+  display: grid;
+  grid-template-columns: 1.4fr 2fr 2fr;
+  column-gap: 16px;
+}
+
+.row2col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 16px;
+}
+
+// ── CitizenID segments ────────────────────────────────────────────────────────
+.cidContainer {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: nowrap;
+}
+
+.cidDash {
+  color: rgba(0, 0, 0, 0.45);
+  flex-shrink: 0;
+  user-select: none;
+}
+
+// ── Phone field ───────────────────────────────────────────────────────────────
+.phoneContainer {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.phoneSep {
+  color: rgba(0, 0, 0, 0.45);
+  flex-shrink: 0;
+  user-select: none;
+}
+
+// ── Table area ────────────────────────────────────────────────────────────────
+.tableActions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.table {
+  background: $card-bg;
+  border-radius: $border-radius;
+  overflow: hidden;
+  width: 100%;
+  box-shadow: $shadow-card;
+}
+
+.paginationBar {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.btn{
+  transition: color 0.3s ease;
+  &:hover{
+    color: #1890ff;
+    cursor: pointer;
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "language": "ภาษา",
+  "home": {
+    "test1Title": "แบบทดสอบที่ 1",
+    "test1Desc": "การจัดการหน้าเว็บ",
+    "test2Title": "แบบทดสอบที่ 2",
+    "test2Desc": "การจัดการหน้าฟอร์ม"
+  },
+  "test1": {
+    "title": "การจัดการหน้าเว็บ",
+    "moveShape": "เลื่อนรูปแบบ",
+    "movePosition": "เปลี่ยนตำแหน่ง"
+  },
+  "test2": {
+    "title": "การจัดการหน้าฟอร์ม",
+    "deleteSelected": "ลบข้อมูล",
+    "selectAll": "เลือกทั้งหมด",
+    "prefix": "คำนำหน้า",
+    "mr": "นาย",
+    "mrs": "นาง",
+    "ms": "นางสาว",
+    "firstName": "ชื่อจริง",
+    "lastName": "นามสกุล",
+    "birthDate": "วันเกิด",
+    "nationality": "สัญชาติ",
+    "citizenId": "เลขบัตรประชาชน",
+    "gender": "เพศ",
+    "male": "ชาย",
+    "female": "หญิง",
+    "other": "ไม่ระบุ",
+    "phone": "หมายเลขโทรศัพท์มือถือ",
+    "passportNo": "หนังสือเดินทาง",
+    "expectedSalary": "เงินเดือนที่คาดหวัง",
+    "submit": "ส่งข้อมูล",
+    "edit": "แก้ไขข้อมูล",
+    "delete": "ลบข้อมูล",
+    "cancel": "ยกเลิก",
+    "resetForm": "ล้างข้อมูล",
+    "prev": "ก่อนหน้า",
+    "next": "ถัดไป",
+    "selectNationality": "กรุณาเลือก",
+    "thai": "ไทย",
+    "american": "อเมริกัน",
+    "japanese": "ญี่ปุ่น",
+    "chinese": "จีน",
+    "british": "อังกฤษ",
+    "french": "ฝรั่งเศส",
+    "validation": {
+      "requiredPrefix": "กรุณาเลือกคำนำหน้า",
+      "requiredFirstName": "กรุณากรอกชื่อจริง",
+      "requiredLastName": "กรุณากรอกนามสกุล",
+      "requiredBirthDate": "กรุณาเลือกวันเกิด",
+      "requiredNationality": "กรุณาเลือกสัญชาติ",
+      "requiredCitizenId": "กรุณากรอกเลขบัตรประชาชนให้ครบ",
+      "requiredGender": "กรุณาเลือกเพศ",
+      "requiredPhone": "กรุณากรอกหมายเลขโทรศัพท์",
+      "invalidPhone": "รูปแบบเบอร์โทรไม่ถูกต้อง (9-10 หลัก)",
+      "requiredSalary": "กรุณากรอกเงินเดือนที่คาดหวัง",
+      "invalidSalary": "กรุณากรอกตัวเลขที่ถูกต้อง"
+    },
+    "table": {
+      "no": "ลำดับ",
+      "name": "ชื่อ",
+      "gender": "เพศ",
+      "phone": "หมายเลขโทรศัพท์มือถือ",
+      "nationality": "สัญชาติ",
+      "actions": "จัดการ"
+    }
+  }
+}
